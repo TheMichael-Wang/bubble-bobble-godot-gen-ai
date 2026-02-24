@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3 uid="uid://dsgr86rde2lts"]
+
+[ext_resource type="Script" uid="uid://doj10aiewyf4d" path="res://scenes/screens/menu.gd" id="1_r88xi"]
+
+[node name="Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_r88xi")
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 0
+offset_left = 500.0
+offset_right = 661.0
+offset_bottom = 23.0
+scale = Vector2(1.0850909, 1.5977118)
+text = "Bubble Bobble Clone"
+
+[node name="Start" type="Label" parent="."]
+layout_mode = 0
+offset_left = 541.5785
+offset_top = 285.96692
+offset_right = 625.5785
+offset_bottom = 308.96692
+text = "Press Start"

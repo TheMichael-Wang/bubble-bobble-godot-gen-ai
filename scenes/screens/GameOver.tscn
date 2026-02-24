@@ -1,0 +1,27 @@
+[gd_scene load_steps=2 format=3 uid="uid://ctsyn5ynnqi1i"]
+
+[ext_resource type="Script" uid="uid://beiig5tkby2nr" path="res://scenes/screens/game_over.gd" id="1_d5qkl"]
+
+[node name="GameOver" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_d5qkl")
+
+[node name="GameOver" type="Label" parent="."]
+layout_mode = 0
+offset_left = 550.0
+offset_top = 200.0
+offset_right = 637.0
+offset_bottom = 223.0
+scale = Vector2(1.5650406, 1.5972223)
+text = "Game Over"
+
+[node name="Restart" type="Label" parent="."]
+layout_mode = 0
+offset_left = 575.0
+offset_top = 325.0
+offset_right = 677.0
+offset_bottom = 374.0
+scale = Vector2(0.99863386, 1)
+text = "Press Restart
+"

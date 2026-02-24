@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://c8ia8vsdudyps"]
+
+[node name="Hud" type="Node2D"]
