@@ -5,6 +5,7 @@ extends Node
 var current_scene: Node
 
 func _ready():
+	print(menu_scene, level_scene, gameover_scene)
 	show_menu()
 func show_menu():
 	switch_to(menu_scene)

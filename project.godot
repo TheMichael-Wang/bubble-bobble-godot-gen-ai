@@ -11,8 +11,14 @@ config_version=5
 [application]
 
 config/name="bubble-bobble-godot"
+run/main_scene="uid://b57l6sugiypxt"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.svg"
+
+[global_group]
+
+bubbles=""
+enemies=""
 
 [input]
 
