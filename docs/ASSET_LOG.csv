@@ -1,0 +1,7 @@
+asset_id,type,tool,prompt_summary,iterations,manual_edit_minutes,main_problems,godot_import_notes,final_path
+player_monkey,sprite_sheet,Leonardo.ai,2D pixel art monkey character,5,30,"No transparent background, needed to downscale resolution","",res://assets_ai/processed/player.png
+enemy_robot,sprite_sheet,Leonardo.ai,2D pixel art robot monster,5,30,"No transparent background, needed downscaling","",res://assets_ai/processed/enemy.png
+tileset_blue,tileset,Leonardo.ai,2D pixel art blue stone platform,4,45,"Squares had strange texture, needed to resize","",res://assets_ai/processed/tileset.png
+heart_icon,ui_icon,Leonardo.ai,2D pixel art red heart,2,10,"image too large","",res://assets_ai/processed/heart.png
+bubble_projectile,sprite,Leonardo.ai,2D pixel art pink bubble,3,20,"No transparent background","",res://assets_ai/processed/bubble.png
+life_icon,ui_icon,Leonardo.ai,2D pixel art monkey head,2,10,"image too large, needed to resize to smaller icon, icon didnt match player character design","",res://assets_ai/processed/life.png
